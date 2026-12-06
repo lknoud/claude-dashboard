@@ -1,0 +1,6 @@
+{
+  "name": "dashboard",
+  "version": "0.1.0",
+  "description": "A live Dashboard pane beside the chat: your agents, their status, and your task list with progress.",
+  "types": "./types/index.d.ts"
+}
